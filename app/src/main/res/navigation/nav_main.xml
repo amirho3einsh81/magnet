@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main.xml"
+    app:startDestination="@id/mapFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.nitrogen.magnet.fragments.DashboardFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_dashboardFragment_to_notifFragment"
+            app:destination="@id/notifFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/accountFragment"
+        android:name="com.nitrogen.magnet.fragments.AccountFragment"
+        android:label="fragment_account"
+        tools:layout="@layout/fragment_account">
+        <action
+            android:id="@+id/action_accountFragment_to_editInformationFragment"
+            app:destination="@id/editInformationFragment" />
+        <action
+            android:id="@+id/action_accountFragment_to_questionFragment"
+            app:destination="@id/questionFragment" />
+        <action
+            android:id="@+id/action_accountFragment_to_suportFragment"
+            app:destination="@id/suportFragment" />
+        <action
+            android:id="@+id/action_accountFragment_to_incentivePlanFragment"
+            app:destination="@id/incentivePlanFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.nitrogen.magnet.fragments.MapFragment"
+        android:label="activity_maps"/>
+    <fragment
+        android:id="@+id/editInformationFragment"
+        android:name="com.nitrogen.magnet.fragments.EditInformationFragment"
+        android:label="fragment_edit_information"
+        tools:layout="@layout/fragment_edit_information" />
+    <fragment
+        android:id="@+id/notifFragment"
+        android:name="com.nitrogen.magnet.fragments.NotifFragment"
+        android:label="fragment_notif"
+        tools:layout="@layout/fragment_notif" />
+    <fragment
+        android:id="@+id/questionFragment"
+        android:name="com.nitrogen.magnet.fragments.QuestionFragment"
+        android:label="fragment_question"
+        tools:layout="@layout/fragment_question" />
+    <fragment
+        android:id="@+id/suportFragment"
+        android:name="com.nitrogen.magnet.fragments.SuportFragment"
+        android:label="fragment_suport"
+        tools:layout="@layout/fragment_suport" />
+    <fragment
+        android:id="@+id/incentivePlanFragment"
+        android:name="com.nitrogen.magnet.fragments.IncentivePlanFragment"
+        android:label="fragment_incentive_plan"
+        tools:layout="@layout/fragment_incentive_plan" />
+</navigation>

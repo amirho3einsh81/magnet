@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#1c2939</color>
+    <color name="background">#16202a</color>
+    <color name="white_200">#f2f2f2</color>
+    <color name="hint_200">#37444d</color>
+    <color name="stroke_200">#37444d</color>
+    <color name="ripple_200">#331c2939</color>
+    <color name="text_title">#ffffff</color>
+    <color name="text_subtitle">#8799a5</color>
+    <color name="icon">#ffffff</color>
+    <color name="yellow_200">#FFE699</color>
+    <color name="yellow_500">#FFC107</color>
+    <color name="yellow_700">#FF9800</color>
+</resources>

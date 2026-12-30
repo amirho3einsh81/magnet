@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="TitleButton" >
+        <attr name="title_text" format="string"/>
+        <attr name="title_textSize" format="dimension"/>
+        <attr name="title_textColor" format="color"/>
+        <attr name="end_icon" format="dimension"/>
+        <attr name="start_icon" format="dimension"/>
+<!--        <attr name="more_text" format="string"/>-->
+<!--        <attr name="more_textSize" format="dimension"/>-->
+<!--        <attr name="more_textColor" format="color"/>-->
+    </declare-styleable>
+</resources>

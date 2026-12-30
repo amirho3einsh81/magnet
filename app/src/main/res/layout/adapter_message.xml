@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_adapter"
+    android:layout_marginStart="24dp"
+    android:layout_marginEnd="24dp"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="16dp">
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:alpha="0.3"
+        android:layout_marginBottom="16dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:background="@color/stroke_200" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="این عنوان آزمایشی است"
+        android:textSize="12sp"
+        android:textColor="@color/text_subtitle"
+        android:drawablePadding="8dp"
+        android:drawableStart="@drawable/ic_menu"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_subtitle"
+        android:textSize="10sp"
+        android:text="این پیام به عنوان پیام نمایشی در این لیست قرار دارد و نمای کلی به این شکل قرار است باشد."/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="خواندن"
+        android:layout_gravity="end"
+        android:textSize="12sp"
+        android:textColor="@color/text_title" />
+</LinearLayout>

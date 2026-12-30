@@ -1,0 +1,95 @@
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:ns1="http://schemas.android.com/apk/res-auto">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Magnet" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="android:navigationBarColor">@color/background</item>
+<!--        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>-->
+<!--        <item name="android:windowLightStatusBar">true</item>-->
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:fontFamily">@font/font_sans_medium</item>
+        <item name="android:layoutDirection">rtl</item>
+        <item name="hintTextColor">@color/hint_200</item>
+        <item name="android:textColor">@color/text_title</item>
+
+        <item name="android:popupMenuStyle">@style/menu</item>
+        <item name="bottomSheetDialogTheme">@style/bottomSheet</item>
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+    <style name="Base.Theme.Magnet.Home" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:layoutDirection">rtl</item>
+<!--        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>-->
+<!--        <item name="android:windowLightStatusBar">true</item>-->
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:fontFamily">@font/font_sans_medium</item>
+        <item name="hintTextColor">@color/hint_200</item>
+        <item name="android:textColor">@color/text_title</item>
+        <item name="tabUnboundedRipple">true</item>
+
+        <item name="android:popupMenuStyle">@style/menu</item>
+        <item name="bottomSheetDialogTheme">@style/bottomSheet</item>
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+    <style name="Base.Theme.Magnet.Start" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="android:layoutDirection">rtl</item>
+        <item name="android:navigationBarColor">@color/yellow_500</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/yellow_500</item>
+        <item name="android:windowBackground">@color/yellow_500</item>
+        <item name="android:fontFamily">@font/font_sans_medium</item>
+        <item name="hintTextColor">@color/hint_200</item>
+        <item name="android:textColor">@color/text_title</item>
+        <item name="tabUnboundedRipple">true</item>
+
+        <item name="android:popupMenuStyle">@style/menu</item>
+        <item name="bottomSheetDialogTheme">@style/bottomSheet</item>
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+
+    <style name="bottomSheet" >
+        <item name="android:elevation">0dp</item>
+<!--        <item name="android:layout_margin">6px</item>-->
+        <item name="isMaterial3Theme">true</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <!--        extends -->
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowSoftInputMode">stateVisible</item>
+        <item name="android:windowAnimationStyle">@style/animate_bottomsheet2</item>
+        <item name="android:windowFrame">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowCloseOnTouchOutside">true</item>
+    </style>
+
+    <style name="animate_bottomsheet">
+        <item name="android:windowEnterAnimation">@anim/m3_bottom_sheet_slide_in</item>
+        <item name="android:windowExitAnimation">@anim/m3_bottom_sheet_slide_out</item>
+    </style>
+    <style name="animate_bottomsheet1">
+        <item name="android:windowEnterAnimation">@anim/abc_popup_enter</item>
+        <item name="android:windowExitAnimation">@anim/abc_popup_exit</item>
+    </style>
+    <style name="animate_bottomsheet2">
+        <item name="android:windowEnterAnimation">@anim/bottom_sheet_side_in</item>
+        <item name="android:windowExitAnimation">@anim/bottom_sheet_side_out</item>
+    </style>
+    <style name="menu">
+        <item name="android:background">@drawable/bg_popup_menu</item>
+        <item name="android:popupBackground">@drawable/bg_popup_menu</item>
+        <item name="popupMenuBackground">@color/gray</item>
+        <item name="android:layoutDirection">ltr</item>
+        <item name="android:popupElevation">12dp</item>
+        <item name="android:translationY">-20dp</item>
+        <item name="popUpToInclusive">true</item>
+    </style>
+
+    <style name="Theme.Magnet" parent="Base.Theme.Magnet" />
+</resources>
